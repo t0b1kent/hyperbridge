@@ -1,0 +1,24 @@
+LIBRARY xtajit64.dll
+
+EXPORTS
+  BTCpu64FlushInstructionCache
+  BTCpu64IsProcessorFeaturePresent
+  BTCpu64NotifyMemoryDirty
+  BTCpu64NotifyReadFile
+  DispatchJump DATA
+  RetToEntryThunk DATA
+  ExitToX64 DATA
+  BeginSimulation DATA
+  FlushInstructionCacheHeavy
+  NotifyMapViewOfSection
+  NotifyMemoryAlloc
+  NotifyMemoryFree
+  NotifyMemoryProtect
+  NotifyUnmapViewOfSection
+  ProcessInit
+  ProcessTerm
+  MacRunnerX87Context
+  ResetToConsistentState
+  ThreadInit
+  ThreadTerm
+  UpdateProcessorInformation
